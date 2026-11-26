@@ -1,0 +1,17 @@
+/* ───────────── 3. SEMÁNTICOS (oscuro) ───────────── */
+
+:root[data-theme="dark"] {
+    --color-bg-app: var(--neutral-950);
+    --color-bg-surface: var(--neutral-850);
+    --color-bg-sidebar: var(--neutral-925);
+    --color-bg-hover: var(--neutral-800);
+
+    --color-border-default: var(--neutral-800);
+
+    --color-text-primary: var(--neutral-75);
+    --color-text-secondary: var(--neutral-450);
+
+    --color-accent-subtle: var(--blue-900);
+
+    --color-shadow: var(--shadow-dark);
+}

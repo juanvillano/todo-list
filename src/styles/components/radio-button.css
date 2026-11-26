@@ -1,0 +1,29 @@
+.radio-button {
+    --radio-bg-color: var(--color-bg-surface);
+    --radio-border: var(--color-priority-low);
+    --radio-radius: var(--radius-full);
+
+    appearance: none;
+
+    border: 2px solid var(--radio-border);
+    background: var(--radio-bg-color);
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: var(--radio-radius);
+}
+
+.radio-button[data-priority="low"] {
+    --radio-border: var(--color-priority-low);
+}
+
+.radio-button[data-priority="medium"] {
+    --radio-border: var(--color-priority-medium);
+}
+
+.radio-button[data-priority="high"] {
+    --radio-border: var(--color-priority-high);
+}
+
+.radio-button[data-priority="urgent"] {
+    --radio-border: var(--color-priority-urgent);
+}

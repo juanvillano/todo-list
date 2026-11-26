@@ -1,0 +1,41 @@
+@layer reset, primitives, semantic, theme, base, components, utilities;
+
+@import url("tokens/primitives.css") layer(primitives);
+@import url("tokens/semantic.css") layer(semantic);
+@import url("tokens/theme-dark.css") layer(theme);
+@import url("base/reset.css") layer(base);
+@import url("base/global.css") layer(base);
+@import url("components/badge.css") layer(components);
+@import url("components/radio-button.css") layer(components);
+
+
+body {
+    background-color: var(--color-bg-app);
+    color: var(--color-text-primary);
+}
+
+.layout {
+    display: flex;
+}
+
+#sidebar {
+    background-color: var(--color-bg-sidebar);
+    border-right: 1px solid var(--color-border-default);
+}
+
+.note {
+    display: flex;
+    gap: var(--gap-inline-md);
+    align-items: start;
+    justify-content: start;
+    border-bottom: 1px solid var(--color-border-default);
+
+    div {
+        display: flex;
+        flex-direction: column;
+
+        .options {
+            display: flex;
+        }
+    }
+}

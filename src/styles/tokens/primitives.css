@@ -1,0 +1,76 @@
+/* ───────────── 1. PRIMITIVOS ───────────── */
+:root {
+    /* Neutrales (matiz azulado 210°–218°) */
+    --neutral-0: #ffffff;
+    /* hsl(0 0% 100%) */
+    --neutral-25: #fbfcfd;
+    /* hsl(210 33% 99%) */
+    --neutral-50: #f4f6f8;
+    /* hsl(210 22% 96%) */
+    --neutral-75: #eef1f5;
+    /* hsl(214 26% 95%) */
+    --neutral-100: #e6e9ee;
+    /* hsl(218 19% 92%) */
+    --neutral-400: #a3aab5;
+    /* hsl(217 11% 67%) */
+    --neutral-450: #8d96a3;
+    /* hsl(216 11% 60%) */
+    --neutral-500: #6b7380;
+    /* hsl(217 9% 46%) */
+    --neutral-800: #262c36;
+    /* hsl(218 17% 18%) */
+    --neutral-850: #171b22;
+    /* hsl(218 19% 11%) */
+    --neutral-900: #14181f;
+    /* hsl(218 22% 10%) */
+    --neutral-925: #13171d;
+    /* hsl(216 21% 9%) */
+    --neutral-950: #101318;
+    /* hsl(218 20% 8%) */
+
+    /* Azul */
+    --blue-50: #e8f0fe;
+    /* hsl(218 92% 95%) */
+    --blue-500: #2f7cf6;
+    /* hsl(217 92% 57%) */
+    --blue-900: #1b2a44;
+    /* hsl(218 43% 19%) */
+
+    /* Rojo, naranja, verde, violeta */
+    --red-500: #e5484d;
+    /* hsl(358 75% 59%) */
+    --orange-500: #f08a24;
+    /* hsl(30 87% 54%) */
+    --green-500: #2faa5b;
+    /* hsl(141 57% 43%) */
+    --violet-500: #8b6fe0;
+    /* hsl(255 65% 66%) */
+
+    /* Sombras */
+    --shadow-light: rgba(20, 24, 31, .06);
+    --shadow-dark: rgba(0, 0, 0, .4);
+
+    --space-0: 0;
+    --space-050: 0.25rem;
+    /* 4px  (half-step) */
+    --space-100: 0.5rem;
+    /* 8px  (unidad base) */
+    --space-150: 0.75rem;
+    /* 12px (half-step) */
+    --space-200: 1rem;
+    /* 16px */
+    --space-300: 1.5rem;
+    /* 24px */
+    --space-400: 2rem;
+    /* 32px */
+    --space-500: 2.5rem;
+    /* 40px */
+    --space-600: 3rem;
+    /* 48px */
+    --space-800: 4rem;
+    /* 64px */
+    --space-1000: 5rem;
+    /* 80px */
+    --space-1200: 6rem;
+    /* 96px */
+}

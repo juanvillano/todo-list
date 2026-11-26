@@ -1,0 +1,83 @@
+/* ───────────── 2. SEMÁNTICOS ───────────── */
+
+:root {
+    /* Fondos */
+    --color-bg-app: var(--neutral-25);
+    --color-bg-surface: var(--neutral-0);
+    /* tarjetas, panel de detalle, input */
+    --color-bg-sidebar: var(--neutral-50);
+    --color-bg-hover: var(--neutral-100);
+
+    /* Bordes */
+    --color-border-default: var(--neutral-100);
+
+    /* Texto */
+    --color-text-primary: var(--neutral-900);
+    --color-text-secondary: var(--neutral-500);
+    --color-text-disabled: var(--neutral-400);
+    /* tareas completadas */
+    --color-text-on-accent: var(--neutral-0);
+
+    /* Acento / interacción */
+    --color-accent: var(--blue-500);
+    --color-accent-subtle: var(--blue-50);
+    /* ítem activo, fila seleccionada, nota */
+    --color-focus-ring: var(--blue-500);
+
+    /* Prioridad */
+    --color-priority-urgent: var(--red-500);
+    --color-priority-high: var(--orange-500);
+    --color-priority-medium: var(--blue-500);
+    --color-priority-low: var(--neutral-400);
+
+    /* Estado de fecha */
+    --color-state-overdue: var(--red-500);
+    --color-state-today: var(--orange-500);
+
+    /* Colores de proyecto (asignables) */
+    --color-project-1: var(--blue-500);
+    --color-project-2: var(--green-500);
+    --color-project-3: var(--violet-500);
+    --color-project-4: var(--red-500);
+    --color-project-5: var(--orange-500);
+
+    /* Elevación */
+    --color-shadow: var(--shadow-light);
+
+
+    /* Espacio entre elementos pequeños (icono + texto, chips) */
+    --gap-inline-xs: var(--space-050);
+    --gap-inline-sm: var(--space-100);
+    --gap-inline-md: var(--space-150);
+
+    /* Espacio vertical entre bloques */
+    --gap-stack-sm: var(--space-100);
+    --gap-stack-md: var(--space-200);
+    --gap-stack-lg: var(--space-300);
+    --gap-stack-xl: var(--space-400);
+
+    /* Padding interno de componentes */
+    --padding-control-y: var(--space-100);
+    /* botones, inputs */
+    --padding-control-x: var(--space-150);
+    --padding-row-y: var(--space-150);
+    /* fila de tarea */
+    --padding-card: var(--space-200);
+    --padding-panel: var(--space-300);
+    /* panel de detalle */
+
+    /* Layout */
+    --page-gutter: var(--space-500);
+    /* 40px escritorio */
+    --page-gutter-mobile: var(--space-200);
+    --section-gap: var(--space-400);
+    --sidebar-width: 15.5rem;
+    /* 248px = 31 × 8 */
+    --detail-width: 25rem;
+    /* 400px = 50 × 8 */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+}
