@@ -1,16 +1,16 @@
 const withTitle = (item) => ({
     getTitle() {
-        console.log(`${this.title} es el titulo de esta tarea.`);
+        return this.title;
     },
     setTitle(title) {
         this.title = title;
-        console.log(`Title was set to: ${this.title}`);
+        return this.title;
     },
     checkTitle() {
         if (!this.title) {
             throw new Error('This task must have a title.');
         }
-    }
+    },
 });
 
 export default withTitle;

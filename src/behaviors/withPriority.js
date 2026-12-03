@@ -1,9 +1,9 @@
 const withPriority = (item) => ({
     getPriority() {
-        console.log(`${this.priority}`)
+        return this.priority;
     },
     setPriority(value) {
-        const priotities = [
+        const priorities = [
             'low', 'medium', 'high', 'urgent',
         ];
 
@@ -11,16 +11,14 @@ const withPriority = (item) => ({
             this.priority = 'low';
         } else {
 
-            for (let i = 0; i < priotities.length; i++) {
-                if (value == priotities[i]) {
-                    this.priority = value;
-                }
+            if (priorities.includes(value)) {
+                this.priority = value;
             }
 
-            console.log(`Esta es la prioridad: ${this.priority}`);
+            return `Esta es la prioridad: ${this.priority}`;
         }
 
     }
 });
 
-export default withPriority;
+export { withPriority };
