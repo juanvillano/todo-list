@@ -1,0 +1,31 @@
+.todo {
+    display: flex;
+    gap: var(--gap-inline-md);
+    align-items: flex-start;
+    border-bottom: 2px solid var(--color-border-default);
+    padding-block: var(--gap-stack-md);
+    padding-inline: var(--gap-inline-sm);
+    border-radius: var(--radius-sm);
+
+    &:hover {
+        background-color: var(--color-bg-sidebar);
+    }
+}
+
+.todo__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-inline-sm);
+}
+
+.todo__title {
+    /* add class="todo__title" to the <h3> */
+    font-weight: var(--font-weight-medium);
+}
+
+.todo__options {
+    display: flex;
+    gap: var(--gap-inline-md);
+    font-size: 0.89em;
+    /* plain text inherits this; badges keep their own size */
+}

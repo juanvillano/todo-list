@@ -3,39 +3,59 @@
 @import url("tokens/primitives.css") layer(primitives);
 @import url("tokens/semantic.css") layer(semantic);
 @import url("tokens/theme-dark.css") layer(theme);
-@import url("base/reset.css") layer(base);
+@import url("base/reset.css") layer(reset);
 @import url("base/global.css") layer(base);
 @import url("components/badge.css") layer(components);
 @import url("components/radio-button.css") layer(components);
+@import url("components/todo.css") layer(components);
 
 
 body {
     background-color: var(--color-bg-app);
     color: var(--color-text-primary);
+    font-family: 'Figtree', sans-serif;
 }
 
 .layout {
-    display: flex;
+    display: grid;
+    grid-template-columns: 20% 80%;
 }
 
 #sidebar {
     background-color: var(--color-bg-sidebar);
     border-right: 1px solid var(--color-border-default);
+    height: 100vh;
 }
 
-.note {
-    display: flex;
-    gap: var(--gap-inline-md);
-    align-items: start;
-    justify-content: start;
-    border-bottom: 1px solid var(--color-border-default);
+#app-content {
+    padding-inline: var(--page-gutter);
 
-    div {
+    section {
+        padding-block: var(--gap-stack-lg)
+    }
+
+    .app-content__header {
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        justify-content: space-between;
+        flex: 1;
 
-        .options {
+        div.header__info {
+            flex-grow: 2;
+
+            p {
+                color: var(--color-text-secondary);
+            }
+        }
+
+        div.header__options {
             display: flex;
+            flex-direction: row;
+            gap: var(--padding-row-y);
+
+            p {
+                color: var(--color-text-secondary);
+            }
         }
     }
 }

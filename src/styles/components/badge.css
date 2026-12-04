@@ -1,12 +1,13 @@
 .badge {
     --badge-bg: var(--color-bg-surface);
-    --badge-border: var(--color-border-default);
+    --badge-border: var(--color-badge-border);
     --badge-fg: var(--color-text-secondary);
     --badge-px: var(--space-100);
     --badge-py: var(--space-025, 2px);
     --badge-gap: var(--space-050);
     --badge-radius: var(--radius-full);
     --badge-font: 0.75rem;
+    --badge-color: var(--color-text-secondary);
 
     display: inline-flex;
     align-items: center;
@@ -15,7 +16,7 @@
     border: 1px solid var(--badge-border);
     border-radius: var(--badge-radius);
     background: var(--badge-bg);
-    color: var(--badge-fg);
+    color: var(--badge-color);
     font-size: var(--badge-font);
     line-height: 1rem;
     white-space: nowrap;
@@ -35,17 +36,20 @@
 .badge[data-tone="today"] {
     --badge-fg: var(--color-state-today);
     --badge-border: var(--color-state-today);
+    --badge-color: var(--color-state-today);
 }
 
 .badge[data-tone="overdue"] {
     --badge-fg: var(--color-state-overdue);
     --badge-border: var(--color-state-overdue);
+    --badge-color: var(--color-state-overdue);
 }
 
 .badge[data-tone="accent"] {
     --badge-bg: var(--color-state-subtle);
     --badge-fg: var(--color-accent);
-    --badge-border: transparent;
+    --badge-color: var(--color-accent);
+    --badge-border: var(--color-accent);
 }
 
 .badge[data-size="sm"] {

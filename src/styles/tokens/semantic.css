@@ -15,6 +15,7 @@
     --color-text-primary: var(--neutral-900);
     --color-text-secondary: var(--neutral-500);
     --color-text-disabled: var(--neutral-400);
+    --color-badge-border: var(--neutral-800);
     /* tareas completadas */
     --color-text-on-accent: var(--neutral-0);
 
@@ -80,4 +81,56 @@
     --radius-md: 12px;
     --radius-lg: 16px;
     --radius-full: 999px;
+
+
+    /* Título de vista ("Hoy", nombre del proyecto) */
+    --text-display-size: var(--font-size-34);
+    --text-display-weight: var(--font-weight-bold);
+    --text-display-leading: var(--line-height-tight);
+    --text-display-tracking: var(--tracking-tight);
+
+    /* Título del panel de detalle */
+    --text-title-size: var(--font-size-24);
+    --text-title-weight: var(--font-weight-bold);
+    --text-title-leading: var(--line-height-snug);
+    --text-title-tracking: var(--tracking-snug);
+
+    /* Encabezado de grupo ("Hoy", "Mañana") y logo */
+    --text-heading-size: var(--font-size-22);
+    --text-heading-weight: var(--font-weight-bold);
+    --text-heading-leading: var(--line-height-snug);
+    --text-heading-tracking: var(--tracking-snug);
+    --text-brand-size: var(--font-size-20);
+
+    /* Título de tarea y campo "Quiero…" */
+    --text-task-size: var(--font-size-18);
+    --text-task-weight: var(--font-weight-regular);
+    --text-task-leading: var(--line-height-snug);
+    --text-input-size: var(--font-size-17);
+
+    /* Texto base */
+    --text-body-size: var(--font-size-16);
+    --text-body-leading: var(--line-height-normal);
+
+    /* Texto secundario: descripción, nota, checklist, subtítulo */
+    --text-body-sm-size: var(--font-size-15);
+    --text-body-sm-leading: var(--line-height-normal);
+
+    /* Controles: chips, botones, sidebar, selects */
+    --text-control-size: var(--font-size-14);
+    --text-control-weight: var(--font-weight-medium);
+
+    /* Metadatos y labels de campo */
+    --text-caption-size: var(--font-size-13);
+    --text-label-weight: var(--font-weight-semibold);
+
+    /* Pills de fecha */
+    --text-micro-size: var(--font-size-12);
+}
+
+
+@media (max-width: 900px) {
+    :root {
+        --text-display-size: var(--font-size-28);
+    }
 }

@@ -29,62 +29,69 @@
                 </ul>
             </nav>
         </aside>
-        <main>
-            <section>
-                <div>
+        <main id="app-content">
+            <section class="app-content__header">
+                <div class="header__info">
                     <h1>Hoy</h1>
-                    <p>Pendientes</p>
+                    <p>4 Pendientes</p>
                 </div>
-                <div>
-                    <span>Ordernar por prioridad</span>
-                </div>
-                <div>
-                    <span>Ocultar completadas</span>
+                <div class="header__options">
+                    <p><span>[]</span> Ordernar por prioridad</p>
+                    <p><span>[]</span> Ocultar completadas</p>
                 </div>
             </section>
-            <section>
+            <section class="app-content__tasks">
                 <h2>Hoy</h2>
                 <ul>
                     <li>
-                        <article class="note">
+                        <article class="todo">
                             <input type="radio" name="" class="radio-button" data-priority="high">
-                            <div>
+                            <div class="todo__info">
                                 <h3>Pagar la factura de la luz</h3>
-                                <div class="options">
-                                    <p class="badge"><span class="badge__label"></span>Hoy</p>
-                                    <p><span></span>0/3</p>
-                                    <p><span></span>Nota</p>
-                                    <p><span></span>Salud</p>
+                                <div class="todo__options">
+                                    <p class="badge" data-tone="today">
+                                        <span class="badge__label"></span>
+                                        Hoy
+                                    </p>
+                                    <p><span>[]</span> 0/3</p>
+                                    <p><span>[]</span> Nota</p>
+                                    <p><span>[]</span> Salud</p>
                                 </div>
                             </div>
                         </article>
                     </li>
                     <li>
-                        <article class="note">
+                        <article class="todo">
                             <input type="radio" name="" class="radio-button" data-priority="medium">
-                            <div>
+                            <div class="todo__info">
                                 <h3>Regar las plantas</h3>
-                                <div class="options">
-                                    <p class="badge" data-tone="accent"><span class="badge__label"></span>Hoy</p>
-                                    <p><span></span>Casa</p>
+                                <div class="todo__options">
+                                    <p class="badge">
+                                        <span class="badge__label"></span>
+                                        Hoy
+                                    </p>
+                                    <p><span>[]</span> Casa</p>
                                 </div>
                             </div>
                         </article>
                     </li>
                     <li>
-                        <article class="note">
+                        <article class="todo">
                             <input type="radio" name="" class="radio-button" data-priority="urgent">
-                            <div>
+                            <div class="todo__info">
                                 <h3>Comprar pan</h3>
-                                <div class="options">
-                                    <p class="badge" data-tone="overdue"><span class="badge__label"></span>Ayer</p>
+                                <div class="todo__options">
+                                    <p class="badge" data-tone="overdue">
+                                        <span class="badge__label"></span>
+                                        Ayer
+                                    </p>
                                 </div>
                             </div>
                         </article>
                     </li>
                 </ul>
             </section>
-            <section>
+            <section class="app-content__completed">
                 <h2>Completadas</h2>
             </section>
         </main>
