@@ -11,8 +11,9 @@
 
     display: inline-flex;
     align-items: center;
+    text-align: left;
     gap: var(--badge-gap);
-    padding: var(--badge-py) var(--badge-px);
+    padding-right: var(--badge-px);
     border: 1px solid var(--badge-border);
     border-radius: var(--badge-radius);
     background: var(--badge-bg);

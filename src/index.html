@@ -36,8 +36,27 @@
                     <p>4 Pendientes</p>
                 </div>
                 <div class="header__options">
-                    <p><span>[]</span> Ordernar por prioridad</p>
-                    <p><span>[]</span> Ocultar completadas</p>
+                    <button class="icon-label">
+                        <span class="icon-label__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-adjustments-horizontal">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M12 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                <path d="M4 6l8 0" />
+                                <path d="M16 6l4 0" />
+                                <path d="M6 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                <path d="M4 12l2 0" />
+                                <path d="M10 12l10 0" />
+                                <path d="M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                <path d="M4 18l11 0" />
+                                <path d="M19 18l1 0" />
+                            </svg>
+                        </span>
+                        Ordenar por prioridad
+                    </button>
+                    <button>Ocultar completadas</button>
                 </div>
             </section>
             <section class="app-content__tasks">
@@ -45,7 +64,7 @@
                 <ul>
                     <li>
                         <article class="todo">
-                            <input type="radio" name="" class="radio-button" data-priority="high">
+                            <input type="checkbox" name="" class="radio-button" data-priority="high">
                             <div class="todo__info">
                                 <h3>Pagar la factura de la luz</h3>
                                 <div class="todo__options">
@@ -53,31 +72,61 @@
                                         <span class="badge__label"></span>
                                         Hoy
                                     </p>
-                                    <p><span>[]</span> 0/3</p>
-                                    <p><span>[]</span> Nota</p>
-                                    <p><span>[]</span> Salud</p>
+                                    <p class="icon-label">
+                                        <span class="icon-label__icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="icon icon-tabler icons-tabler-outline icon-tabler-list">
+                                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                                <path d="M9 6l11 0" />
+                                                <path d="M9 12l11 0" />
+                                                <path d="M9 18l11 0" />
+                                                <path d="M5 6l0 .01" />
+                                                <path d="M5 12l0 .01" />
+                                                <path d="M5 18l0 .01" />
+                                            </svg>
+                                        </span>
+                                        0/3
+                                    </p>
+                                    <p class="icon-label">
+                                        <span class="icon-label__icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round"
+                                                class="icon icon-tabler icons-tabler-outline icon-tabler-note">
+                                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                                <path d="M13 20l7 -7" />
+                                                <path
+                                                    d="M13 20v-6a1 1 0 0 1 1 -1h6v-7a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h7" />
+                                            </svg>
+                                        </span>
+                                        Nota
+                                    </p>
+                                    <p class="icon-label"><span class="dot"></span> Salud</p>
                                 </div>
                             </div>
                         </article>
                     </li>
                     <li>
                         <article class="todo">
-                            <input type="radio" name="" class="radio-button" data-priority="medium">
+                            <input type="checkbox" name="" class="radio-button" data-priority="medium">
                             <div class="todo__info">
                                 <h3>Regar las plantas</h3>
                                 <div class="todo__options">
                                     <p class="badge">
-                                        <span class="badge__label"></span>
+                                        <span class="badge__label">
+                                        </span>
                                         Hoy
                                     </p>
-                                    <p><span>[]</span> Casa</p>
+                                    <p class="icon-label"><span class="dot" data-project="2"></span> Casa</p>
                                 </div>
                             </div>
                         </article>
                     </li>
                     <li>
                         <article class="todo">
-                            <input type="radio" name="" class="radio-button" data-priority="urgent">
+                            <input type="checkbox" name="" class="radio-button" data-priority="urgent">
                             <div class="todo__info">
                                 <h3>Comprar pan</h3>
                                 <div class="todo__options">

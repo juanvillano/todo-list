@@ -1,0 +1,22 @@
+.icon-label {
+    --icon-label-color: var(--color-text-disabled);
+    --icon-label-gap: var(--space-050);
+    --icon-label-size: 1.05em;
+
+    display: inline-flex;
+    align-items: center;
+    gap: var(--icon-label-gap);
+    color: var(--icon-label-color);
+    border: none;
+    background-color: transparent;
+}
+
+.icon-label__icon {
+    display: inline-flex;
+    flex: none;
+
+    svg {
+        width: var(--icon-label-size);
+        height: var(--icon-label-size);
+    }
+}

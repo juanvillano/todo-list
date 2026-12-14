@@ -28,4 +28,10 @@
     gap: var(--gap-inline-md);
     font-size: 0.89em;
     /* plain text inherits this; badges keep their own size */
+
+    p {
+        display: flex;
+        align-items: center;
+        gap: var(--gap-inline-sm);
+    }
 }

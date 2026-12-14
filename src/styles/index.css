@@ -6,8 +6,12 @@
 @import url("base/reset.css") layer(reset);
 @import url("base/global.css") layer(base);
 @import url("components/badge.css") layer(components);
-@import url("components/radio-button.css") layer(components);
+@import url("components/check-button.css") layer(components);
 @import url("components/todo.css") layer(components);
+@import url("components/icon-label.css") layer(components);
+@import url("components/nav-item.css") layer(components);
+@import url("components/dot.css") layer(components);
+
 
 
 body {
@@ -53,9 +57,13 @@ body {
             flex-direction: row;
             gap: var(--padding-row-y);
 
-            p {
+            /* p {
                 color: var(--color-text-secondary);
-            }
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: var(--gap-inline-xs);
+            } */
         }
     }
 }

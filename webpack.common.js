@@ -34,6 +34,13 @@ export default {
           filename: 'fonts/[name][ext][query]'
         },
       },
+      {
+        test: /\.(svg|png|ico)$/i,
+        type: 'asset/resource',
+        generator: {
+          filename: 'icons/[name][ext][query]'
+        },
+      },
     ],
   },
 };

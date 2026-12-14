@@ -1,0 +1,33 @@
+.dot {
+    --dot-bg: var(--color-project-1);
+    --dot-size: 1rem;
+    --dot-radius: var(--radius-full);
+
+    display: inline-flex;
+    flex: none;
+
+    width: var(--dot-size);
+    height: var(--dot-size);
+    border-radius: var(--dot-radius);
+    background-color: var(--dot-bg);
+}
+
+.dot[data-project="1"] {
+    --dot-bg: var(--color-project-1);
+}
+
+.dot[data-project="2"] {
+    --dot-bg: var(--color-project-2);
+}
+
+.dot[data-project="3"] {
+    --dot-bg: var(--color-project-3);
+}
+
+.dot[data-project="4"] {
+    --dot-bg: var(--color-project-4);
+}
+
+.dot[data-project="5"] {
+    --dot-bg: var(--color-project-5);
+}

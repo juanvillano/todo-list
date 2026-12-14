@@ -1,0 +1,9 @@
+.count {
+    --count-size: var(--text-body-sm-size);
+    --count-color: var(--color-text-secondary);
+
+    font-size: var(--count-size);
+    color: var(--count-color);
+    font-variant-numeric: tabular-nums;
+    min-width: 2ch;
+}
