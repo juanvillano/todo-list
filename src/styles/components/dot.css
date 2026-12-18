@@ -1,7 +1,7 @@
 .dot {
     --dot-bg: var(--color-project-1);
-    --dot-size: 1rem;
-    --dot-radius: var(--radius-full);
+    --dot-size: 0.75em;
+    --dot-radius: var(--radius-md);
 
     display: inline-flex;
     flex: none;

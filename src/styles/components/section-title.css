@@ -1,0 +1,26 @@
+.section-title {
+    --section-title-size: var(--text-body-sm-size);
+    --section-title-weight: var(--text-task-weight);
+    --section-title-leading: var(--text-title-leading);
+    --section-title-tracking: var(--text-title-tracking);
+    --section-title-color: var(--color-text-disabled);
+    --section-left-padding: var(--gap-inline-md);
+
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    font-size: var(--section-title-size);
+    font-weight: var(--section-title-weight);
+    line-height: var(--section-title-leading);
+    letter-spacing: var(--section-title-tracking);
+    color: var(--section-title-color);
+    padding-left: var(--section-left-padding);
+    padding-bottom: var(--section-left-padding);
+
+    svg {
+        width: 12px;
+        height: 12px;
+    }
+
+}

@@ -11,22 +11,80 @@
 <body>
     <div class="layout">
         <aside id="sidebar">
-            <p>Hecho</p>
-            <nav>
-                <ul>
-                    <li>Hoy</li>
-                    <li>Próximos</li>
-                    <li>Bandeja de entrada</li>
-                    <li>Todos</li>
+            <a class="sidebar__brand">Hecho</a>
+            <nav class="sidebar__nav" aria-label="principal">
+                <ul class="nav-list">
                     <li>
-                        <span>Proyectos</span>
-                        <ul>
-                            <li>Campaña de enero</li>
-                            <li>Casa</li>
-                            <li>Salud</li>
-                        </ul>
+                        <a class="nav-item" href="" aria-current="page">
+                            <span class="nav-item__title">Hoy</span>
+                            <span class="nav-item__action count">3</span>
+                        </a>
                     </li>
+                    <li>
+                        <a class="nav-item" href="">
+                            <span class="nav-item__title">Próximos</span>
+                            <span class="nav-item__action count">3</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-item" href="">
+                            <span class="nav-item__title">Bandeja de entrada</span>
+                            <span class="nav-item__action count">3</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-item" href="">
+                            <span class="nav-item__title">Todas</span>
+                            <span class="nav-item__action count">8</span>
+                        </a>
+                    </li>
+                    <li>
                 </ul>
+
+                <section class="" sidebar__group>
+                    <div class="section-title">
+                        <p>Proyectos</p>
+                        <button>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-plus">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M12 5l0 14" />
+                                <path d="M5 12l14 0" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <ul class="nav-list" id="project-list">
+                        <li>
+                            <a class="nav-item" href="">
+                                <span class="nav-item__title">
+                                    <span class="dot" data-project="4"></span>
+                                    Campaña de enero
+                                </span>
+                                <span class="nav-item__action count">3</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="nav-item" href="">
+                                <span class="nav-item__title">
+                                    <span class="dot" data-project="3"></span>
+                                    Casa
+                                </span>
+                                <span class="nav-item__action count">3</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="nav-item" href="">
+                                <span class="nav-item__title">
+                                    <span class="dot" data-project="1"></span>
+                                    Salud
+                                </span>
+                                <span class="nav-item__action count">3</span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
             </nav>
         </aside>
         <main id="app-content">

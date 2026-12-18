@@ -1,11 +1,13 @@
 .nav-item {
-    --nav-text-color: var(--color-text-secondary);
-    --nav-text-size: var(--text-display-size);
-    --nav-text-weight: var(--text-display-weight);
+    --nav-text-color: var(--color-text-primary);
+    --nav-text-size: var(--text-body-size);
+    --nav-text-weight: var(--text-task-weight);
     --nav-text-tracking: var(--text-display-tracking);
     --nav-text-leading: var(--text-display-leading);
     --nav-bg: transparent;
+    --nav-radius: var(--radius-sm);
 
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -15,6 +17,9 @@
     letter-spacing: var(--nav-text-tracking);
     line-height: var(--nav-text-leading);
     background-color: var(--nav-bg);
+    text-decoration: none;
+    padding: var(--gap-inline-md);
+    border-radius: var(--nav-radius);
 }
 
 .nav-item__title {
@@ -22,11 +27,14 @@
     display: inline-flex;
     align-items: center;
     justify-content: start;
-    gap: var(--gap-inline-xs);
+    gap: var(--gap-inline-sm);
 }
 
 .nav-item__action {
     flex: 1;
+    display: inline-flex;
+    align-items: end;
+    justify-content: end;
 }
 
 
