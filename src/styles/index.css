@@ -13,7 +13,7 @@
 @import url("components/dot.css") layer(components);
 @import url("components/count.css") layer(components);
 @import url("components/section-title.css") layer(components);
-
+@import url("components/icon-button.css") layer(components);
 
 
 body {

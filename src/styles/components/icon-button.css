@@ -1,0 +1,28 @@
+.icon-button {
+    --icon-button-bg: transparent;
+    --icon-button-radius: var(--radius-sm);
+    --icon-button-hover-bg: var(--color-bg-hover);
+    --icon-button-size: 1.75rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap-inline-sm);
+    background-color: var(--icon-button-bg);
+    border-radius: var(--icon-button-radius);
+    border-color: transparent;
+    width: var(--icon-button-size);
+    height: var(--icon-button-size);
+
+    svg {
+        color: var(--color-text-secondary);
+    }
+}
+
+.icon-button:hover {
+    background-color: var(--icon-button-hover-bg);
+
+    svg {
+        color: var(--color-text-primary);
+    }
+}
