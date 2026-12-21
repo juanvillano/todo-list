@@ -14,6 +14,7 @@
 @import url("components/count.css") layer(components);
 @import url("components/section-title.css") layer(components);
 @import url("components/icon-button.css") layer(components);
+@import url("components/brand-icon.css") layer(components);
 
 
 body {
@@ -50,6 +51,7 @@ body {
 
 .sidebar__brand {
     padding-left: var(--gap-inline-md);
+    padding-bottom: var(--gap-stack-md);
 }
 
 .nav-list {

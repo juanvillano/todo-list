@@ -1,30 +1,47 @@
 .check-button[type="checkbox"] {
     appearance: none;
 
-    --radio-bg-color: var(--color-bg-surface);
-    --radio-border: var(--color-priority-low);
-    --radio-radius: var(--radius-full);
+    --check-bg-color: var(--color-bg-surface);
+    --check-border: var(--color-priority-low);
+    --check-radius: var(--radius-full);
+    --check-inside-padding: var(--gap-inline-xs);
 
-    border: 2px solid var(--radio-border);
-    background: var(--radio-bg-color);
+    display: flex;
+    border: 2px solid var(--check-border);
+    background-color: var(--check-bg-color);
     width: 1.45rem;
     height: 1.45rem;
-    border-radius: var(--radio-radius);
     place-content: center;
+    border-radius: var(--check-radius);
+    padding: var(--check-inside-padding);
+}
+
+.check-button[type="checkbox"]::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    border-radius: var(--check-radius);
+    background-color: var(--check-border);
+    transform: scale(0);
+    transition: transform 0.15s ease-in-out;
+}
+
+.check-button[type="checkbox"]:checked::before {
+    transform: scale(1);
 }
 
 .check-button[data-priority="low"] {
-    --radio-border: var(--color-priority-low);
+    --check-border: var(--color-priority-low);
 }
 
 .check-button[data-priority="medium"] {
-    --radio-border: var(--color-priority-medium);
+    --check-border: var(--color-priority-medium);
 }
 
 .check-button[data-priority="high"] {
-    --radio-border: var(--color-priority-high);
+    --check-border: var(--color-priority-high);
 }
 
 .check-button[data-priority="urgent"] {
-    --radio-border: var(--color-priority-urgent);
+    --check-border: var(--color-priority-urgent);
 }

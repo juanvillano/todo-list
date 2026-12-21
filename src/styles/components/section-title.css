@@ -4,7 +4,9 @@
     --section-title-leading: var(--text-title-leading);
     --section-title-tracking: var(--text-title-tracking);
     --section-title-color: var(--color-text-disabled);
-    --section-left-padding: var(--gap-inline-md);
+    --section-title-left-padding: var(--gap-inline-md);
+    --section-title-bottom-padding: var(--padding-control-y);
+    --section-title-top-padding: var(--gap-stack-md);
 
     width: 100%;
     display: flex;
@@ -15,8 +17,9 @@
     line-height: var(--section-title-leading);
     letter-spacing: var(--section-title-tracking);
     color: var(--section-title-color);
-    padding-left: var(--section-left-padding);
-    padding-bottom: var(--section-left-padding);
+    padding-top: var(--section-title-top-padding);
+    padding-left: var(--section-title-left-padding);
+    padding-bottom: var(--section-title-bottom-padding);
 
     svg {
         width: 12px;

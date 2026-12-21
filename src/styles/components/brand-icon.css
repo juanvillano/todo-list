@@ -1,0 +1,31 @@
+.brand-icon {
+    --brand-icon-bg: var(--color-accent);
+    --brand-icon-color: var(--color-text-primary);
+    --brand-icon-size: 1.75rem;
+    --brand-icon-rounded: var(--radius-sm);
+    --brand-icon-gap: var(--gap-inline-md);
+    --brand-icon-font-size: var(--text-heading-size);
+    --brand-icon-font-weight: var(--text-heading-weight);
+
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--brand-icon-gap);
+
+    span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: var(--brand-icon-size);
+        height: var(--brand-icon-size);
+        background-color: var(--brand-icon-bg);
+        border-radius: var(--brand-icon-rounded);
+    }
+
+    p {
+        font-size: var(--brand-icon-font-size);
+        font-weight: var(--brand-icon-font-weight);
+    }
+
+}

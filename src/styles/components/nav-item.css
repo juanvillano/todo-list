@@ -42,3 +42,8 @@
     color: var(--color-accent);
     background-color: var(--color-bg-hover);
 }
+
+
+.nav-item:hover {
+    background-color: var(--color-bg-hover);
+}
